@@ -14,3 +14,4 @@
 - [Is My Computer On Fire](http://ismycomputeronfire.com/)
 - [crzy.site](https://crzy.site/)
 - [iambored.site](https://iambored.site/) - An interactive web platform designed to help users break out of boredom by teleporting them to a random, curated website.
+- [Sablet](https://sablet.xn--udsye.art/) - Send a silent black cat over the eaves to fetch a stranger's anonymous wax-sealed note.
